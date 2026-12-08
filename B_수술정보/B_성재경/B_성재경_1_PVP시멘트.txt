@@ -1,0 +1,80 @@
+[파일명] B_성재경_1_PVP시멘트.txt
+[분량] 약 50~55초
+
+<영상 제목>
+[척추 골절] 척추뼈에 시멘트를 넣는다고요?
+
+
+──────────────────────────────
+<썸네일>
+──────────────────────────────
+문구: 척추뼈에 시멘트를?
+배경유형: 이미지AI
+배경설명: 골다공증 척추뼈에 골시멘트가 주입되는 그림
+규격: 9:16 / 1080x1920
+프롬프트:
+Vertical 9:16 aspect ratio, 1080x1920 pixels, poster-style medical thumbnail. Background: a human lumbar spine, with one vertebra visibly collapsed and flattened (compression fracture) among healthy vertebrae. A thin needle enters the collapsed vertebra and white bone cement glows inside it. Dark navy blue background, dramatic cyan rim lighting, clean 3D render, high contrast. Text: large, bold Korean title "척추뼈에 시멘트를?" split into two lines, in white with a subtle dark outline, perfectly legible, placed exactly at the center of the image, both horizontally and vertically. Render the Korean text exactly as written, with no extra characters or other text. No watermark, no logo, no blood, no gore.
+
+
+──────────────────────────────
+[장면 1] 0:00~0:07 (인트로)
+──────────────────────────────
+진행자 : 원장님, 척추뼈가 골절됐을 때 뼈 안에 시멘트를 넣는다던데, 정말 괜찮은 건가요?
+성재경 : 아, 경피적 척추체 성형술, 줄여서 PVP라고 하는 시술이죠.
+
+배경유형: 이미지AI
+배경설명: 척추 모형이 놓인 차분한 공간 (흐린 배경)
+규격: 9:16 / 1080x1920
+프롬프트:
+Vertical 9:16 aspect ratio, 1080x1920 pixels, a calm minimalist space with an anatomical spine model on a shelf, heavily blurred with shallow depth of field, soft navy and gray tones, no people, no text, no logos. Leave the center empty.
+
+
+──────────────────────────────
+[장면 2] 0:07~0:22 (시술 설명)
+──────────────────────────────
+성재경 : 주로 골다공증 때문에 척추뼈가 주저앉는 압박골절에 고려하는데요.
+성재경 : 국소마취 후 가느다란 바늘로 골절된 뼈 안에 의료용 골시멘트를 넣어 안정화하는 시술입니다.
+
+배경유형: 영상AI
+배경설명: 골절된 척추뼈에 바늘로 골시멘트가 들어가는 3D 영상
+규격: 9:16 / 1080x1920 / 10초 (편집에서 0.67배속으로 15초에 맞춤)
+프롬프트:
+Photorealistic 3D medical animation, vertical 9:16, 1080x1920 pixels, 10 seconds. Close-up of a human lumbar spine with one vertebra collapsed and flattened (compression fracture) among healthy vertebrae. A thin needle slowly enters the collapsed vertebra, and white bone cement gradually fills it from the inside while the vertebra stabilizes. Slow, smooth camera push-in throughout. Dark navy blue background, dramatic cyan rim lighting, clean 3D render, high contrast. No text, no letters, no watermark, no logo, no blood, no gore.
+
+
+──────────────────────────────
+[장면 3] 0:22~0:37 (시술 전·후)
+──────────────────────────────
+성재경 : 왼쪽이 시술 전, 오른쪽이 시술 후입니다. 높이가 낮아진 골절 부위에 시멘트가 채워진 게 보이시죠?
+성재경 : 통증을 줄이는 데 도움이 되지만, 낮아진 높이가 꼭 원래대로 회복되는 건 아닙니다.
+
+배경유형: PACS
+배경설명: 좌 시술 전 / 우 시술 후 (환자 정보 완전 삭제)
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (직접 캡처)
+
+
+──────────────────────────────
+[장면 4] 0:37~0:47 (시술 대상)
+──────────────────────────────
+성재경 : 모든 척추 골절에 필요한 시술은 아닙니다.
+성재경 : 통증이 심하고 MRI에서 최근 골절로 확인되면, 보존적 치료 경과와 환자 상태를 종합해 결정합니다.
+
+배경유형: 이미지AI
+배경설명: 푸른 척추 MRI 화면 (흐린 배경)
+규격: 9:16 / 1080x1920
+프롬프트:
+Vertical 9:16 aspect ratio, 1080x1920 pixels, glowing blue spine MRI scan on a dark screen, blurred with shallow depth of field, navy and cyan tones. No people, no text, no logos. Leave the center empty.
+
+
+──────────────────────────────
+[장면 5] 0:47~0:55 (마무리)
+──────────────────────────────
+진행자 : 그럼 시술만 하면 끝인가요?
+성재경 : 아닙니다. 골다공증이 원인이면 골밀도 검사와 약물치료를 함께 해야 재골절을 막을 수 있습니다.
+
+배경유형: 이미지AI
+배경설명: 뼈 구조를 암시하는 추상 이미지 (흐린 배경)
+규격: 9:16 / 1080x1920
+프롬프트:
+Vertical 9:16 aspect ratio, 1080x1920 pixels, abstract bone density concept, soft glowing bone structure, blurred, navy and cyan tones. No people, no text, no logos. Leave the center empty.

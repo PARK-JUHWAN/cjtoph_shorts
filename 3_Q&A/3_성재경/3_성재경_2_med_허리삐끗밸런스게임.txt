@@ -1,0 +1,72 @@
+﻿[파일명] 3_성재경_2_med_허리삐끗밸런스게임.txt
+[분량] 약 55초
+[메모] 의학 내용은 성재경 원장님이 실제 진료 기준에 맞게 확인하고 수정한다. A/B 선택지 자막과 효과음은 편집에서 넣는다.
+
+<영상 제목>
+[밸런스 게임] 허리 삐끗했을 때, 누워서 쉬기 vs 움직이기?
+
+
+──────────────────────────────
+<썸네일>
+──────────────────────────────
+문구: 삐끗하면 누워? 걸어?
+배경유형: 이미지AI
+배경설명: 화면 전체를 꽉 채운 은은한 3D 허리뼈 오브제(허리 통증 부위가 호박색으로 빛남) 위, 정중앙에 큼직한 한글 문구
+규격: 9:16 / 1080x1920
+프롬프트:
+Vertical 9:16 aspect ratio, 1080x1920 pixels, high-impact YouTube Shorts thumbnail, full-bleed composition with no empty space. Background: a huge glowing translucent 3D human lumbar spine with a pulsing amber pain highlight at the lower back, filling the entire frame behind the text, rendered subtly and slightly darkened and softly blurred so it never competes with the text; on the left a faint glowing 3D pillow icon and on the right a faint glowing 3D sneaker icon, symbolizing rest versus movement; electric blue and cyan light streaks, cinematic rim lighting, volumetric light rays, dark navy background, ultra-sharp, photorealistic, high contrast. Text: placed in the dead center of the image, both horizontally and vertically, large and bold, occupying about 80% of the image width, perfectly legible against the background. First line Korean "삐끗하면" in a thick modern heavy sans-serif font (like Pretendard Black), white with a soft drop shadow; second line Korean "누워? 걸어?" in the same font, noticeably larger, in bright yellow (#FFD400) with a thin dark outline, a soft neon glow and a 3D extruded drop shadow, tight letter spacing, looks like professional designer thumbnail typography. Render the Korean text exactly as written, with no extra characters and no other text. No people, no faces, no watermark, no logo, no blood, no gore.
+
+
+──────────────────────────────
+[장면 1] 0:00~0:12 (선택지 던지기)
+──────────────────────────────
+진행자 : 원장님, 허리 삐끗하면 누워서 쉬기 vs 그래도 움직이기, 하나만 고르세요!
+성재경 : 저는 움직이는 쪽이요. 근데 '무조건'은 아니에요.
+
+배경유형: 이미지AI
+배경설명: 위쪽은 푸른 빛의 포근한 침대와 베개, 아래쪽은 은은한 시안빛 길 위의 운동화 (흐린 배경)
+규격: 9:16 / 1080x1920
+프롬프트:
+Vertical 9:16 aspect ratio, 1080x1920 pixels, a split composition: the upper half shows a cozy bed with a pillow in soft blue light, the lower half shows a pair of sneakers on a calm path in soft cyan light, both heavily blurred with shallow depth of field, navy and cyan tones, no people, no text, no logos. Leave the center empty.
+
+
+──────────────────────────────
+[장면 2] 0:12~0:26 (이럴 땐 A, 이럴 땐 B)
+──────────────────────────────
+진행자 : 무조건은 아니다? 그럼 언제 쉬어요?
+성재경 : 처음 하루 이틀은 잠깐 쉬어도 돼요. 근데 며칠씩 누워만 있으면 더 굳어요.
+진행자 : 그럼 어떻게 해요?
+성재경 : 참을 수 있는 선에서 천천히 걷는 게 좋아요.
+
+배경유형: 이미지AI
+배경설명: 장면 1 이미지 재사용
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (장면 1 이미지 재사용)
+
+
+──────────────────────────────
+[장면 3] 0:26~0:40 (병원 가는 기준)
+──────────────────────────────
+진행자 : 그럼 병원은 언제 가요? 그냥 참고 걸으면 돼요?
+성재경 : 다리에 힘이 빠지거나 대소변이 이상하면 바로 오세요.
+성재경 : 다리 저림이 계속되거나 며칠 지나도 안 풀려도 오시고요. 그냥 뻐근한 정도면 지켜보셔도 돼요.
+
+배경유형: 이미지AI
+배경설명: 호박색 경고 불빛이 은은하게 비치는 푸른 척추 MRI 화면 (흐린 배경)
+규격: 9:16 / 1080x1920
+프롬프트:
+Vertical 9:16 aspect ratio, 1080x1920 pixels, a glowing blue lumbar spine MRI scan on a dark screen with a subtle amber warning glow at the lower back, heavily blurred with shallow depth of field, navy and cyan tones with a hint of amber, no people, no text, no logos. Leave the center empty.
+
+
+──────────────────────────────
+[장면 4] 0:40~0:55 (꿀팁 마무리)
+──────────────────────────────
+진행자 : 걸을 때 조심할 건요?
+성재경 : 허리 숙이거나 무거운 걸 드는 건 며칠 피하세요.
+진행자 : 결국 쉬지도, 무리하지도 말라는 거네요?
+성재경 : 딱 그거예요. 허리는 멈추는 게 아니라 천천히 쓰는 거예요.
+
+배경유형: 이미지AI
+배경설명: 장면 1 이미지 재사용
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (장면 1 이미지 재사용)

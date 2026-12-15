@@ -1,0 +1,80 @@
+﻿[파일명] 3_성재경_1_fun_신경외과선택이유.txt
+[분량] 약 50~55초
+[메모] (가안) 표시 대사는 성재경 원장님의 실제 경험에 맞게 단어를 고쳐 쓴다.
+
+<영상 제목>
+[솔직 인터뷰] 다시 태어나도 신경외과 하실 거예요?
+
+
+──────────────────────────────
+<썸네일>
+──────────────────────────────
+문구: 다시 태어나도 신경외과?
+배경유형: 이미지AI
+배경설명: 화면 전체를 꽉 채운 은은한 3D 뇌·척추 오브제 위, 정중앙에 큼직한 한글 문구
+규격: 9:16 / 1080x1920
+프롬프트:
+Vertical 9:16 aspect ratio, 1080x1920 pixels, high-impact YouTube Shorts thumbnail, full-bleed composition with no empty space. Background: a huge glowing translucent 3D human brain connected to a luminous 3D spine, filling the entire frame behind the text, rendered subtly and slightly darkened and softly blurred so it never competes with the text, electric blue and cyan neural light streaks, faint holographic MRI panels on both sides, cinematic rim lighting, volumetric light rays, dark navy background, ultra-sharp, photorealistic, high contrast. Text: placed in the dead center of the image, both horizontally and vertically, large and bold, occupying about 80% of the image width, perfectly legible against the background. First line Korean "다시 태어나도" in a thick modern heavy sans-serif font (like Pretendard Black), white with a soft drop shadow; second line Korean "신경외과?" in the same font, noticeably larger, in bright yellow (#FFD400) with a thin dark outline, a soft neon glow and a 3D extruded drop shadow, tight letter spacing, looks like professional designer thumbnail typography. Render the Korean text exactly as written, with no extra characters and no other text. No people, no faces, no watermark, no logo, no blood, no gore.
+
+
+──────────────────────────────
+[장면 1] 0:00~0:06 (인트로)
+──────────────────────────────
+진행자 : 원장님, 솔직히 다시 태어나도 신경외과 하실 거예요?
+성재경 : (가안) 갑자기요? 아니, 이유부터 말씀드릴게요.
+
+배경유형: 촬영자료
+배경설명: 진료실에서 원장님이 환자에게 설명하는 사진
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (병원 촬영 사진 사용)
+
+
+──────────────────────────────
+[장면 2] 0:06~0:18 (선택 계기)
+──────────────────────────────
+진행자 : 그럼 처음부터 가보죠. 많고 많은 과 중에 왜 하필 신경외과예요?
+성재경 : (가안) 처음부터 정해둔 건 아니에요. 실습 돌면서 뇌랑 척추를 봤는데 이게 제일 재밌더라고요.
+진행자 : 어려운 데가 재밌었다고요?
+성재경 : (가안) 이상하죠? 근데 어려운 만큼 끌렸어요.
+
+배경유형: 촬영자료
+배경설명: 병동에서 환자에게 설명하는 사진
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (병원 촬영 사진 사용)
+
+
+──────────────────────────────
+[장면 3] 0:18~0:30 (매력)
+──────────────────────────────
+진행자 : 신경외과 하면 무섭고 힘들다고들 하잖아요. 그래도 매력이 있어요?
+성재경 : (가안) 힘든 건 맞아요. 근데 원인을 딱 찾아서 설명드릴 때 퍼즐 맞춘 느낌이 들어요. 그게 중독성 있어요.
+
+배경유형: 촬영자료
+배경설명: 시술 또는 수술 준비 모습 사진
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (병원 촬영 사진 사용)
+
+
+──────────────────────────────
+[장면 4] 0:30~0:42 (보람)
+──────────────────────────────
+진행자 : 그럼 의사로서 제일 뿌듯한 순간은요?
+성재경 : (가안) 설명 듣고 "아, 큰일은 아니네요" 하면서 표정이 풀리실 때요. 그 얼굴 보면 피곤한 게 싹 잊혀요.
+
+배경유형: 촬영자료
+배경설명: 진료실에서 환자와 대화하는 모습 사진
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (병원 촬영 사진 사용)
+
+
+──────────────────────────────
+[장면 5] 0:42~0:55 (마무리)
+──────────────────────────────
+진행자 : 자, 처음 질문 다시 갑니다. 다시 태어나도 신경외과 하실 거예요?
+성재경 : (가안) 하죠. 근데 당직은 좀 줄이고 싶네요.
+진행자 : 솔직하시네요.
+
+배경유형: 촬영자료
+배경설명: 진료실에서 원장님 정면 사진
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (병원 촬영 사진 사용)

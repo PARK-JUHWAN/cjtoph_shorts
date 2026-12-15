@@ -1,0 +1,66 @@
+﻿[파일명] 3_성재경_3_fun_환자유형밸런스게임.txt
+[분량] 약 55초
+[메모] (가안) 표시 대사는 성재경 원장님의 실제 속마음에 맞게 고쳐 쓴다. 환자를 깎아내리는 표현은 쓰지 않는다. A/B 선택지 자막과 효과음은 편집에서 넣는다.
+
+<영상 제목>
+[진료실 속마음] 원장님이 더 편한 환자는? 밸런스 게임
+
+
+──────────────────────────────
+<썸네일>
+──────────────────────────────
+문구: 원장님의 속마음 환자 밸런스게임
+배경유형: 이미지AI
+배경설명: 화면 전체를 꽉 채운 은은한 거대 3D 저울(왼쪽 접시에 뇌, 오른쪽 접시에 척추) 위, 정중앙에 큼직한 한글 문구
+규격: 9:16 / 1080x1920
+프롬프트:
+Vertical 9:16 aspect ratio, 1080x1920 pixels, high-impact YouTube Shorts thumbnail, full-bleed composition with no empty space. Background: a huge glowing translucent 3D balance scale with a luminous 3D brain on the left pan and a luminous 3D spine on the right pan, filling the entire frame behind the text, rendered subtly and slightly darkened and softly blurred so it never competes with the text; cyan light on the left side and amber light on the right side, cinematic rim lighting, volumetric light rays, dark navy background, ultra-sharp, photorealistic, high contrast. Text: placed in the dead center of the image, both horizontally and vertically, large and bold, occupying about 80% of the image width, perfectly legible against the background. First line Korean "원장님의 속마음" in a thick modern heavy sans-serif font (like Pretendard Black), white with a soft drop shadow; second line Korean "환자 밸런스게임" in the same font, noticeably larger, in bright yellow (#FFD400) with a thin dark outline, a soft neon glow and a 3D extruded drop shadow, tight letter spacing, looks like professional designer thumbnail typography. Render the Korean text exactly as written, with no extra characters and no other text. No people, no faces, no watermark, no logo, no blood, no gore.
+
+
+──────────────────────────────
+[장면 1] 0:00~0:14 (첫 번째 밸런스 게임)
+──────────────────────────────
+진행자 : 밸런스 게임 갑니다! 질문 엄청 많은 환자 vs 모든 말에 반박하는 환자?
+성재경 : (가안) (웃음) 질문 많은 쪽이죠. 풀어드리면 되니까요. 반박은... 일단 끝까지 들어는 봅니다.
+
+배경유형: 이미지AI
+배경설명: 왼쪽은 시안빛, 오른쪽은 호박빛으로 은은하게 빛나는 두 개의 구체가 있는 밸런스 게임 무대 (흐린 배경)
+규격: 9:16 / 1080x1920
+프롬프트:
+Vertical 9:16 aspect ratio, 1080x1920 pixels, an abstract balance-game stage background with two softly glowing orbs, one cyan on the left and one amber on the right, heavily blurred bokeh on a dark navy background, no people, no text, no letters, no logos. Leave the center empty.
+
+
+──────────────────────────────
+[장면 2] 0:14~0:28 (두 번째 밸런스 게임)
+──────────────────────────────
+진행자 : 그럼 인터넷 검색 다 하고 오는 환자 vs 아무것도 모르는 환자?
+성재경 : (가안) 검색하고 오신 분이요. 말이 빨리 통하거든요. 근데 인터넷이랑 제 얘기가 다르면 저를 믿어주세요.
+
+배경유형: 이미지AI
+배경설명: 장면 1 이미지 재사용
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (장면 1 이미지 재사용)
+
+
+──────────────────────────────
+[장면 3] 0:28~0:42 (세 번째 밸런스 게임)
+──────────────────────────────
+진행자 : 진료 끝났는데 "선생님, 하나만 더요" 하는 환자 vs 말없이 나가서 나중에 전화하는 환자?
+성재경 : (가안) 하나만 더요 쪽이요! 그 하나가 제일 중요한 질문일 때가 많아요.
+
+배경유형: 이미지AI
+배경설명: 장면 1 이미지 재사용
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (장면 1 이미지 재사용)
+
+
+──────────────────────────────
+[장면 4] 0:42~0:55 (결론 질문)
+──────────────────────────────
+진행자 : 마지막! 그럼 원장님이 제일 좋아하는 환자는요?
+성재경 : (가안) 아픈 데를 솔직하게 말해주시는 분이요. 언제부터, 어떻게 아픈지만 알려주셔도 진료가 훨씬 빨라져요.
+
+배경유형: 이미지AI
+배경설명: 장면 1 이미지 재사용
+규격: 9:16 / 1080x1920
+프롬프트: 없음 (장면 1 이미지 재사용)
